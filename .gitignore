@@ -4,6 +4,7 @@
 # Except tex files
 
 !.gitignore
+!LICENSE
 !*.tex
 !*.bib
 
